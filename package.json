@@ -1,12 +1,14 @@
 {
-  "name": "dream-the-muse-api",
-  "version": "1.0.0",
-  "private": true,
-  "type": "module",
-  "scripts": { "start": "node server.mjs" },
-  "engines": { "node": ">=22" },
-  "dependencies": {
-    "express": "^5.0.0",
-    "dotenv": "^16.0.0"
-  }
+    "name": "Codespace for Skills!",
+    "image": "mcr.microsoft.com/devcontainers/universal:2",
+    "features": {},
+    "forwardPorts": [3000],
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "GitHub.copilot",
+                "GitHub.copilot-chat"
+            ]
+        }
+    }
 }
