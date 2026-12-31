@@ -1,0 +1,122 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DREAM THE MUSE · EPK</title>
+<style>
+:root{--g:#d8b26e;--a:#8c1c24;--t:#d9d2c3;--m:#8f897d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:#050505;color:var(--t);font-family:Georgia,"Times New Roman",serif;line-height:1.75;overflow-x:hidden}
+canvas#c{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.grain{position:fixed;inset:-50%;z-index:5;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/></filter><rect width='200' height='200' filter='url(%23n)'/></svg>");animation:gr .6s steps(6) infinite}
+@keyframes gr{0%{transform:translate(0,0)}25%{transform:translate(-3%,2%)}50%{transform:translate(2%,-3%)}75%{transform:translate(-2%,-1%)}100%{transform:translate(3%,3%)}}
+.vig{position:fixed;inset:0;z-index:4;pointer-events:none;background:radial-gradient(ellipse at center,transparent 45%,rgba(0,0,0,.85) 100%)}
+.bar{position:fixed;left:0;right:0;height:6vh;background:#000;z-index:6}.bar.t{top:0}.bar.b{bottom:0}
+main{position:relative;z-index:1}
+section{max-width:820px;margin:0 auto;padding:90px 26px}
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;max-width:none}
+.k{font:11px ui-monospace,Menlo,Consolas,monospace;letter-spacing:.5em;text-transform:uppercase;color:var(--m);opacity:0;animation:in 3s .4s forwards}
+h1{font-weight:400;font-size:clamp(38px,10vw,104px);letter-spacing:.22em;margin:.3em 0 .2em;line-height:1.05;color:#efe6d2;text-shadow:0 0 40px rgba(216,178,110,.25);opacity:0;animation:in 3.5s 1s forwards;padding-left:.22em}
+.tag{font-size:13px;letter-spacing:.45em;color:var(--g);text-transform:uppercase;opacity:0;animation:in 3s 2.2s forwards}
+.pitch{max-width:560px;margin:34px auto 30px;font-size:17px;font-style:italic;color:var(--t);opacity:0;animation:in 3s 3.2s forwards}
+.cta{opacity:0;animation:in 3s 4s forwards}
+@keyframes in{to{opacity:1}}
+.btn{display:inline-block;text-decoration:none;color:var(--g);font:12px ui-monospace,Menlo,Consolas,monospace;letter-spacing:.4em;padding:14px 30px;border:1px solid var(--g);margin:6px;transition:.5s;text-transform:uppercase}
+.btn:hover{background:var(--g);color:#000;box-shadow:0 0 30px rgba(216,178,110,.4)}
+.line{width:1px;height:70px;background:linear-gradient(var(--g),transparent);margin:40px auto 0;opacity:.6}
+h2{font:11px ui-monospace,Menlo,Consolas,monospace;letter-spacing:.5em;text-transform:uppercase;color:var(--g);margin:0 0 26px;display:flex;align-items:center;gap:16px}
+h2:after{content:"";flex:1;height:1px;background:linear-gradient(90deg,rgba(216,178,110,.5),transparent)}
+p{margin:.5em 0}.small{font-size:12px;color:var(--m)}
+.rv{opacity:0;transform:translateY(22px);transition:opacity 1.6s,transform 1.6s}.rv.on{opacity:1;transform:none}
+.title{font-size:clamp(24px,5vw,38px);letter-spacing:.12em;color:#efe6d2;margin:0 0 14px;font-weight:400}
+.laurel{display:inline-block;margin-top:10px;padding:8px 16px;border:1px solid rgba(216,178,110,.5);font:11px ui-monospace,monospace;letter-spacing:.2em;color:var(--g);text-transform:uppercase}
+.scenes{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1px;background:rgba(216,178,110,.2);border:1px solid rgba(216,178,110,.2)}
+.sc{background:linear-gradient(180deg,#0b0a09,#050505);padding:28px 22px}
+.sc b{display:block;font:11px ui-monospace,monospace;letter-spacing:.3em;color:var(--g);margin-bottom:10px;font-weight:400}
+.sc span{font-size:15px;color:var(--t)}
+.tr{list-style:none;padding:0;margin:0}
+.tr li{display:flex;gap:22px;padding:16px 0;border-bottom:1px solid rgba(216,178,110,.15);font-size:19px;color:#efe6d2}
+.tr i{font:normal 12px ui-monospace,monospace;color:var(--g);letter-spacing:.2em;padding-top:6px}
+.words{font-size:15px;letter-spacing:.12em;color:var(--m)}.words em{font-style:normal;color:var(--t)}
+.words b{color:var(--g);font-weight:400;padding:0 8px}
+a{color:var(--g);text-decoration:none;border-bottom:1px solid rgba(216,178,110,.4)}
+.credit{text-align:center}
+.credit .name{font-size:22px;letter-spacing:.3em;color:#efe6d2;text-transform:uppercase}
+.credit .role{font:11px ui-monospace,monospace;letter-spacing:.4em;color:var(--m);margin-bottom:22px;text-transform:uppercase}
+.soc a{margin:0 14px;font:12px ui-monospace,monospace;letter-spacing:.3em;text-transform:uppercase}
+.end{text-align:center;font-style:italic;color:var(--g);padding:40px 20px 120px;letter-spacing:.1em}
+</style></head><body>
+<canvas id="c"></canvas><div class="vig"></div><div class="grain"></div><div class="bar t"></div><div class="bar b"></div>
+<main>
+<section class="hero">
+<div class="k">Electronic Press Kit</div>
+<h1>DREAM<br>THE MUSE</h1>
+<div class="tag">Cinematic Pop · Electronic Atmospheres</div>
+<p class="pitch">Music for visual storytelling: celestial landscapes, crystalline architecture, and sacred symbolism, told through poetic songs and dreamlike electronic sound.</p>
+<div class="cta"><a class="btn" href="https://s.disco.ac/aeijishcubby" target="_blank" rel="noopener">Listen</a><a class="btn" href="#contact">Contact</a></div>
+<div class="line"></div>
+</section>
+
+<section class="rv"><h2>About</h2><p>Dream the Muse is the cinematic music project of Darya Bayandina, blending electronic production, poetic songwriting, and immersive sound design. Exploring memory, transformation, longing, and resilience, each song unfolds as an emotional narrative, created for independent listening and as a companion to visual storytelling.</p></section>
+
+<section class="rv"><h2>Featured track</h2><div class="title">I'M WALKING UNDER THIS MOONLIGHT</div>
+<p>A cinematic pop ballad with atmospheric production, emotional vocals, and a dreamlike nocturnal mood. Moonlight, empty streets, and fading city lights frame a personal story of longing, absence, and the desire to let go of pain.</p>
+<div class="laurel">Runner-Up · Unsigned Only Music Awards 2026 · AI Category</div>
+<p class="small">Artist-provided; verification pending.</p></section>
+
+<section class="rv"><h2>The universe</h2><div class="scenes"><div class="sc"><b>I · ATMOSPHERE</b><span>Atmospheric electronic beds, pulses, and slow-building tension for space and multiverse imagery.</span></div><div class="sc"><b>II · RITUAL</b><span>Ritual Glitch Mashin and The Slow Shaman Protocol for ancient-meets-future scenes.</span></div><div class="sc"><b>III · EMOTION</b><span>The featured ballad for loss, longing, and quiet character moments between the spectacle.</span></div></div></section>
+
+<section class="rv"><h2>Sonic &amp; visual identity</h2>
+<p class="words">Cinematic pop<b>/</b>Electronic atmospheres<b>/</b>Poetic storytelling<b>/</b>Mythic imagery<b>/</b>Dreamlike sound design</p>
+<p>Crystalline architecture, celestial landscapes, and sacred symbolism form the visual universe. The recurring Golden Thread motif connects music, image, and narrative.</p></section>
+
+<section class="rv"><h2>The Omega Vein</h2><ul class="tr"><li><i>01</i>I'm walking under this moonlight</li><li><i>02</i>Ritual Glitch Mashin</li><li><i>03</i>Ashcall</li><li><i>04</i>The Slow Shaman Protocol</li></ul>
+<p style="text-align:center;margin-top:34px"><a class="btn" href="https://s.disco.ac/aeijishcubby" target="_blank" rel="noopener" style="border-bottom:1px solid var(--g)">Listen on DISCO</a></p></section>
+
+<section class="rv"><h2>Available for</h2><p class="words"><em>Sync licensing</em><b>/</b><em>Film &amp; TV placement</em><b>/</b><em>Soundtrack projects</em><b>/</b><em>Creative collaborations</em><b>/</b><em>Visual art &amp; installations</em></p></section>
+
+<section class="rv credit" id="contact"><h2>Contact</h2>
+<div class="name">Darya Bayandina</div><div class="role">Creator · Dream the Muse</div>
+<p><a href="mailto:bayashka2016@gmail.com">bayashka2016@gmail.com</a><br>+7 996 794 95 88</p>
+<p class="soc" style="margin-top:22px"><a href="https://youtube.com/@dreamthemuse" target="_blank" rel="noopener">YouTube</a><a href="https://www.tiktok.com/@dreamthemuse" target="_blank" rel="noopener">TikTok</a></p>
+<p class="small" style="margin-top:30px">© Dream the Muse. Independent project.</p></section>
+<div class="end">Music as a portal. Stories as frequencies.</div>
+</main>
+<script>
+const c=document.getElementById('c'),x=c.getContext('2d');let W,H,D=[];
+function rs(){W=c.width=innerWidth;H=c.height=innerHeight;D=Array.from({length:70},()=>({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.2+.3,v:Math.random()*.15+.03,p:Math.random()*9}))}
+addEventListener('resize',rs);rs();
+function f(t){x.fillStyle='#050505';x.fillRect(0,0,W,H);
+const g=x.createRadialGradient(W*.5+Math.sin(t/9000)*80,H*.4,0,W*.5,H*.4,Math.max(W,H)*.7);g.addColorStop(0,'#8c1c2433');g.addColorStop(.5,'#8c1c240d');g.addColorStop(1,'#00000000');x.fillStyle=g;x.fillRect(0,0,W,H);
+const g2=x.createRadialGradient(W*.15,H*.9,0,W*.15,H*.9,Math.max(W,H)*.5);g2.addColorStop(0,'#1f4a5c22');g2.addColorStop(1,'#00000000');x.fillStyle=g2;x.fillRect(0,0,W,H);
+D.forEach(d=>{d.y-=d.v;if(d.y<0)d.y=H;x.globalAlpha=.15+.3*Math.abs(Math.sin(t/2500+d.p));x.fillStyle='#d8b26e';x.beginPath();x.arc(d.x,d.y,d.r,0,6.283);x.fill()});x.globalAlpha=1;
+x.strokeStyle='rgba(216,178,110,.10)';x.lineWidth=1;const cx=W*.5,cy=H*.42,R=Math.min(W,H)*.4;
+for(let i=0;i<4;i++){x.save();x.translate(cx,cy);x.rotate(t/16000*(i%2?1:-1)+i);x.scale(1,.3+.1*i);x.beginPath();x.arc(0,0,R*(.6+i*.17),0,6.283);x.stroke();x.restore()}
+requestAnimationFrame(f)}requestAnimationFrame(f);
+const io=new IntersectionObserver(e=>e.forEach(i=>{if(i.isIntersecting)i.target.classList.add('on')}),{threshold:.15});
+document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+</script>
+<style id="film">
+.film{position:fixed;inset:0;z-index:7;pointer-events:none;width:100%;height:100%}
+.flick{position:fixed;inset:0;z-index:8;pointer-events:none;background:#000;opacity:0;animation:fl 5s steps(1) infinite}
+@keyframes fl{0%{opacity:.04}3%{opacity:.14}5%{opacity:.02}9%{opacity:.09}12%{opacity:.03}40%{opacity:.06}42%{opacity:.16}44%{opacity:.03}70%{opacity:.07}73%{opacity:.12}75%{opacity:.02}100%{opacity:.05}}
+.grain{opacity:.14!important}
+main{animation:weave 7s ease-in-out infinite}
+@keyframes weave{0%,100%{transform:translate(0,0)}20%{transform:translate(.6px,-.5px)}45%{transform:translate(-.5px,.4px)}70%{transform:translate(.4px,.6px)}}
+body{filter:sepia(.18) contrast(1.08) saturate(.9)}
+.perf{position:fixed;top:0;bottom:0;width:22px;z-index:9;pointer-events:none;background:#0a0806;background-image:repeating-linear-gradient(to bottom,transparent 0 14px,#d9cdb4 14px 30px,transparent 30px 46px);background-size:8px 46px;background-repeat:repeat-y;background-position:7px 0;opacity:.55;animation:run 1.2s linear infinite}
+.perf.l{left:0;border-right:1px solid rgba(216,178,110,.25)}.perf.r{right:0;border-left:1px solid rgba(216,178,110,.25)}
+@keyframes run{to{background-position:7px 46px}}
+@media(max-width:600px){.perf{width:14px;background-size:5px 34px;background-position:4px 0;background-image:repeating-linear-gradient(to bottom,transparent 0 10px,#d9cdb4 10px 22px,transparent 22px 34px)}@keyframes run{to{background-position:4px 34px}}}
+</style>
+<div class="perf l"></div><div class="perf r"></div><div class="flick"></div><canvas class="film" id="film"></canvas>
+<script>
+(function(){const c=document.getElementById('film'),x=c.getContext('2d');let W,H;
+function rs(){W=c.width=innerWidth;H=c.height=innerHeight}addEventListener('resize',rs);rs();
+let last=0,sc=[];
+function d(t){if(t-last>83){last=t;x.clearRect(0,0,W,H);
+if(Math.random()<.35)sc.push({x:Math.random()*W,l:60+Math.random()*H*.8,y:Math.random()*H*.2,a:.15+Math.random()*.35,life:2+Math.random()*5|0});
+sc=sc.filter(s=>s.life-->0);
+sc.forEach(s=>{x.strokeStyle='rgba(235,225,200,'+s.a+')';x.lineWidth=Math.random()<.2?1.5:.8;x.beginPath();x.moveTo(s.x+Math.random()*1.5,s.y);x.lineTo(s.x+Math.random()*2-1,s.y+s.l);x.stroke()});
+const n=4+Math.random()*10|0;for(let i=0;i<n;i++){const px=Math.random()*W,py=Math.random()*H,r=Math.random()*1.8+.3;x.fillStyle='rgba(230,220,195,'+(.25+Math.random()*.5)+')';x.beginPath();x.arc(px,py,r,0,6.283);x.fill()}
+if(Math.random()<.12){const px=Math.random()*W,py=Math.random()*H;x.strokeStyle='rgba(225,215,190,.35)';x.lineWidth=.8;x.beginPath();x.moveTo(px,py);x.bezierCurveTo(px+8,py+6,px-6,py+14,px+4,py+24);x.stroke()}
+if(Math.random()<.05){x.fillStyle='rgba(255,170,60,.06)';x.fillRect(0,0,W*.12,H)}
+}requestAnimationFrame(d)}requestAnimationFrame(d)})();
+</script>
+</body></html>
